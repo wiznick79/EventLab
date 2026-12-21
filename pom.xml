@@ -8,7 +8,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.2.0</version>
+        <version>4.2.1</version>
         <relativePath />
     </parent>
     <groupId>pt.eventlab</groupId>
@@ -26,8 +26,8 @@
         <module>services/lab-console</module>
     </modules>
     <properties>
-        <azure-servicebus.version>7.19.1</azure-servicebus.version>
-        <azure-identity.version>1.19.0</azure-identity.version>
+        <azure-servicebus.version>7.19.2</azure-servicebus.version>
+        <azure-identity.version>1.19.1</azure-identity.version>
         <jackson-2-bom.version>2.21.8</jackson-2-bom.version>
         <mockito.version>5.25.0</mockito.version>
         <postgresql.version>42.7.12</postgresql.version>
